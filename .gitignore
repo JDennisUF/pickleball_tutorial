@@ -1,0 +1,19 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit cache and state
+.streamlit/
+
+# Local environment settings
+.env
+.env.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
